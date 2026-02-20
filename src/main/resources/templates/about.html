@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About</title>
+</head>
+<body>
+<h1>Ini adalah About Page</h1>
+<p th:text="${textHello}"></p>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <td><b>Tempat Tanggal Lahir</b></td>
+        <td th:text="${TempatTanggalLahir}"></td>
+    </tr>
+    <tr>
+        <td><b>Alamat</b></td>
+        <td th:text="${Alamat}"></td>
+    </tr>
+    <tr>
+        <td><b>Email</b></td>
+        <td th:text="${Email}"></td>
+    </tr>
+    <tr>
+        <td><b>No. Telepon</b></td>
+        <td th:text="${noTelepon}"></td>
+    </tr>
+    <tr>
+        <td><b>Pendidikan</b></td>
+        <td th:text="${pendidikan}"></td>
+    </tr>
+    <tr>
+        <td><b>Hobi</b></td>
+        <td th:text="${hobi}"></td>
+    </tr>
+
+</table>
+
+<a th:href="@{/}">Home</a>
+<a th:href="@{/products}">Produk</a>
+
+</body>
+</html>
